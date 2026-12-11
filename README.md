@@ -135,6 +135,21 @@ libraryDependencies += "org.apache.opennlp" % "opennlp-models-langdetect" % "${o
 compile group: "org.apache.opennlp", name: "opennlp-models-langdetect", version: "${opennlp.version}"
 ```
 
+### Using Models in shaded Jars
+
+Every model jar lists its models in an index at `META-INF/opennlp/models.properties`, which OpenNLP uses to find the models
+on the classpath. If you shade several model jars into one jar (uber or fat jar), append these files instead of keeping only one,
+otherwise only the models of one jar are found. With the `maven-shade-plugin`:
+
+```
+<transformer implementation="org.apache.maven.plugins.shade.resource.AppendingTransformer">
+    <resource>META-INF/opennlp/models.properties</resource>
+</transformer>
+```
+
+With Gradle Shadow, use `append("META-INF/opennlp/models.properties")`; with sbt-assembly, `MergeStrategy.concat` for this path.
+See "Models in shaded jars" in the OpenNLP manual for details and for model jars without an index.
+
 For more details please check our [documentation](https://opennlp.apache.org/docs/)
 
 
