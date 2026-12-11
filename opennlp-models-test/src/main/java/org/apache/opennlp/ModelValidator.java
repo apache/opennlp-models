@@ -65,18 +65,15 @@ public class ModelValidator {
     }
 
     for (String model : expectedModels) {
-      boolean found;
-      for (Path availableJar : availableModelJars) {
-        found = isModelInJar(availableJar, model);
-        if (found) {
-          return;
-        }
+      final boolean found = availableModelJars.stream()
+          .anyMatch(availableJar -> isModelInJar(availableJar, model));
+      if (!found) {
+        throw new IllegalArgumentException(
+            "Expected model '" + model + "' could not be found inside the generated JAR files!");
       }
-      throw new IllegalArgumentException(
-          "Expected model '" + model + "' could not be found inside the generated JAR files!");
     }
-
-
+    System.err.println("Validated " + expectedModels.size() + " models in "
+        + availableModelJars.size() + " JAR files.");
   }
 
   /**
@@ -150,6 +147,8 @@ public class ModelValidator {
       return stream
               .filter(Files::isRegularFile)
               .filter(path -> !path.startsWith(testDir))
+              // the training modules contain code, not models
+              .filter(path -> !path.startsWith(projectDir.resolve("opennlp-models-training")))
               .filter(path -> regexPattern.matcher(path.getFileName().toString()).matches())
               .filter(path -> !path.getFileName().toString().contains("javadoc"))  // Exclude files containing "javadoc"
               .filter(path -> !path.getFileName().toString().contains("source"))  // Exclude files containing "source"
