@@ -22,7 +22,12 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
+import java.util.HexFormat;
 import java.util.List;
+import java.util.Properties;
+import java.util.jar.JarEntry;
 import java.util.jar.JarFile;
 import java.util.regex.Pattern;
 import java.util.stream.Stream;
@@ -31,6 +36,8 @@ import java.util.stream.Stream;
  * Simple validator run via Maven to check the produced JAR files for validity.
  */
 public class ModelValidator {
+
+  private static final String MODEL_INDEX = "META-INF/opennlp/models.properties";
 
   public static void main(String[] args) {
     if (args.length != 1) {
@@ -53,6 +60,10 @@ public class ModelValidator {
           "; Actual: " + availableModelJars.size());
     }
 
+    for (Path availableJar : availableModelJars) {
+      validateIndex(availableJar);
+    }
+
     for (String model : expectedModels) {
       boolean found;
       for (Path availableJar : availableModelJars) {
@@ -66,6 +77,62 @@ public class ModelValidator {
     }
 
 
+  }
+
+  /**
+   * Checks that the jar contains the model index ({@value #MODEL_INDEX}) and that every model
+   * in the jar has an entry in it with its language and the SHA-256 of the model file.
+   *
+   * @param jarFilePath The model jar to check.
+   * @throws IllegalArgumentException Thrown if the index is missing or does not describe the models.
+   */
+  public static void validateIndex(Path jarFilePath) {
+    try (JarFile jarFile = new JarFile(jarFilePath.toFile())) {
+      final JarEntry indexEntry = jarFile.getJarEntry(MODEL_INDEX);
+      if (indexEntry == null) {
+        throw new IllegalArgumentException(jarFilePath + " does not contain " + MODEL_INDEX);
+      }
+      final Properties index = new Properties();
+      try (InputStream in = jarFile.getInputStream(indexEntry)) {
+        index.load(in);
+      }
+      final List<JarEntry> models = jarFile.stream()
+          .filter(entry -> entry.getName().endsWith(".bin")).toList();
+      if (models.isEmpty()) {
+        throw new IllegalArgumentException(jarFilePath + " does not contain a model");
+      }
+      for (JarEntry model : models) {
+        final String name = model.getName();
+        if (index.getProperty(name + ".language") == null) {
+          throw new IllegalArgumentException(MODEL_INDEX + " of " + jarFilePath
+              + " has no language for " + name);
+        }
+        final String sha256;
+        try (InputStream in = jarFile.getInputStream(model)) {
+          sha256 = sha256(in);
+        }
+        if (!sha256.equals(index.getProperty(name + ".sha256"))) {
+          throw new IllegalArgumentException(MODEL_INDEX + " of " + jarFilePath
+              + " has a wrong SHA-256 for " + name);
+        }
+      }
+    } catch (IOException e) {
+      throw new RuntimeException("Failed to read the JAR file: " + jarFilePath, e);
+    }
+  }
+
+  private static String sha256(InputStream in) throws IOException {
+    try {
+      final MessageDigest digest = MessageDigest.getInstance("SHA-256");
+      final byte[] buffer = new byte[8192];
+      int read;
+      while ((read = in.read(buffer)) != -1) {
+        digest.update(buffer, 0, read);
+      }
+      return HexFormat.of().formatHex(digest.digest());
+    } catch (NoSuchAlgorithmException e) {
+      throw new IllegalStateException(e);
+    }
   }
 
   public static boolean isModelInJar(Path jarFilePath, String expectedModel) {

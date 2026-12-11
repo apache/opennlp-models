@@ -46,6 +46,7 @@ under the License.
                 <filtering>true</filtering>
                 <includes>
                     <include>**/model.properties</include>
+                    <include>META-INF/opennlp/models.properties</include>
                 </includes>
             </resource>
             <resource>
