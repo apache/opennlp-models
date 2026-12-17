@@ -219,6 +219,10 @@ When adding new models to the `pom.xml`, ensure to add new models to the `expect
 In addition, make sure a sha256 hash is computed on each binary artifact. 
 The corresponding value must be set or updated correctly for each model type and language.                                       
 
+## Releasing
+
+The release process and the steps to verify a reproducible build are described in [RELEASING.md](RELEASING.md).
+
 ## Contributing
 
 The Apache OpenNLP project is developed by volunteers and is always looking for new contributors to work on all parts of the project. Every contribution is welcome and needed to make it better. A contribution can be anything from a small documentation typo fix to a new component.

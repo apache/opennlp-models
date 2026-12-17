@@ -1,0 +1,28 @@
+The Apache {{COMMITTEE}} team is pleased to announce the release of
+Apache {{PROJECT_NAME}} {{VERSION}}.
+
+The Apache OpenNLP library is a machine learning based toolkit for the
+processing of natural language text. Apache OpenNLP Models provides
+pre-trained models for language detection, sentence detection,
+tokenization, part-of-speech tagging and lemmatization as Maven
+artifacts. You can read more about the models on the project website:
+
+  https://opennlp.apache.org/models.html
+
+The models are available from Maven Central with the group id
+org.apache.opennlp and the version {{VERSION}}.
+
+The source release is available from the Apache download area:
+
+  {{DOWNLOAD_URL}}
+
+Changes in this version:
+
+[Add the main changes of this release]
+
+Please let us know [1] if you encounter any problems.
+
+On behalf of the Apache {{COMMITTEE}} team,
+{{YOUR_FULL_NAME}} ({{YOUR_ASF_ID}})
+
+[1] https://issues.apache.org/jira/browse/OPENNLP

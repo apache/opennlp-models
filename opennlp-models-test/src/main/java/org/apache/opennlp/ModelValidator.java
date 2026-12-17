@@ -147,6 +147,10 @@ public class ModelValidator {
       return stream
               .filter(Files::isRegularFile)
               .filter(path -> !path.startsWith(testDir))
+              // only the jars built by the modules, not the copies in target/reference (maven-artifact-plugin)
+              // and in target/checkout of the root module (maven-release-plugin)
+              .filter(path -> path.getParent().endsWith("target"))
+              .filter(path -> !path.startsWith(projectDir.resolve("target")))
               // the training modules contain code, not models
               .filter(path -> !path.startsWith(projectDir.resolve("opennlp-models-training")))
               .filter(path -> regexPattern.matcher(path.getFileName().toString()).matches())
