@@ -41,7 +41,7 @@ jobs:
       - name: Setup Java
         uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
-          distribution: adopt
+          distribution: temurin
           java-version: 17
       - id: extract_version
         name: Extract version
