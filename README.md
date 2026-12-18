@@ -196,7 +196,9 @@ The format must be followed: `<Language>|<2-digit-locale-code>|<UD treebank name
                        
 #### Adjusting training parameters
 
-Once you're done with the preparations, check the `ud-train.conf` file. With this config file, you can adjust the number of threads used for certain training steps. 
+Once you're done with the preparations, check the `ud-train.conf` file. With this config file, you can adjust the number of threads used for certain training steps.
+To train several languages at the same time, set `CONCURRENCY` in `ud-train.sh` or in the environment, e.g. `CONCURRENCY=4 ./ud-train.sh`.
+Each running language needs its own heap and threads, so plan for `CONCURRENCY` times both. 
 Moreover, it is possible to adjust the number of iterations (default: 150) to achieve (slightly) better model performance.
 
 #### Executing 'ud-train.sh'
