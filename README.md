@@ -19,7 +19,7 @@ Welcome to Apache OpenNLP Models!
 ===========
 
 [![GitHub license](https://img.shields.io/badge/license-Apache%202-blue.svg)](https://raw.githubusercontent.com/apache/opennlp-models/main/LICENSE)
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.apache.opennlp/opennlp-models/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.apache.opennlp/opennlp-models)
+#[![Maven Central](https://img.shields.io/maven-central/v/org.apache.opennlp/opennlp-models)](https://img.shields.io/maven-central/v/org.apache.opennlp/opennlp-models)
 [![Build Status](https://github.com/apache/opennlp-models/workflows/Java%20CI/badge.svg)](https://github.com/apache/opennlp-models/actions)
 [![Contributors](https://img.shields.io/github/contributors/apache/opennlp-models)](https://github.com/apache/opennlp-models/graphs/contributors)
 [![GitHub pull requests](https://img.shields.io/github/issues-pr-raw/apache/opennlp-models.svg)](https://github.com/apache/opennlp-models/pulls)
@@ -45,9 +45,10 @@ You can also follow our [mailing lists](https://opennlp.apache.org/mailing-lists
 
 ## Overview
 
-We provide **Tokenizer**, **Sentence Detector** and **Part-of-Speech Tagger** models for the following 36 languages:
+We provide **Tokenizer**, **Sentence Detector** and **Part-of-Speech Tagger** models for the following 40 languages:
 
    - Afrikaans
+   - Arabic
    - Armenian
    - Basque
    - Bulgarian
@@ -63,10 +64,12 @@ We provide **Tokenizer**, **Sentence Detector** and **Part-of-Speech Tagger** mo
    - Georgian
    - German
    - Greek
+   - Hindi
    - Icelandic
    - Indonesian
    - Irish
    - Italian
+   - Japanese
    - Kazakh
    - Korean
    - Latvian
@@ -83,6 +86,7 @@ We provide **Tokenizer**, **Sentence Detector** and **Part-of-Speech Tagger** mo
    - Swedish
    - Turkish
    - Ukrainian
+   - Urdu
 
 These models are compatible with OpenNLP `>= 1.0.0`. Further details are available at the [OpenNLP Models](https://opennlp.apache.org/models.html) 
 page and in the [CHANGELOG](https://dist.apache.org/repos/dist/release/opennlp/models/ud-models-1.3/CHANGES).
