@@ -53,6 +53,10 @@ TRAIN_LEMMATIZER="true"
 EVAL_AFTER_TRAINING="true"
 # If 'true, training of experimental languages will be attempted, otherwise only stable languages & treebanks are used
 EXPERIMENTAL_LANGUAGES="false"
+# The number of languages to train at the same time, 1 to train them one after the other. Each language runs one OpenNLP
+# call at a time, which uses its JVM heap and the Threads of the OPENNLP_CONFIG: plan for CONCURRENCY times both.
+# With more than 1, a failing language does not stop the others; the script fails at the end and names the languages.
+CONCURRENCY="${CONCURRENCY:-1}"
 # If 'true', all release preparation steps are conducted, 'false' otherwise
 CREATE_RELEASE="false"
 # The public key from the OPENNLP KEYS file in short form
@@ -77,8 +81,13 @@ sentence_eos_chars() {
 # Create output directory
 mkdir -p ${OUTPUT_MODELS}
 
-for i in "${MODELS[@]}"
-do
+case "${CONCURRENCY}" in
+  ''|*[!0-9]*|0) echo "CONCURRENCY must be a positive number, not '${CONCURRENCY}'" >&2; exit 1 ;;
+esac
+
+# Trains, evaluates and signs the models of one entry of MODELS
+train_language() {
+  local i="$1"
   echo -e "\n"
   echo $i
   # Not LANG, which is the locale: Java decodes the arguments, e.g. -eosChars, with its charset
@@ -164,7 +173,36 @@ do
     fi
   fi
 
-done
+}
+
+if [ "${CONCURRENCY}" -eq 1 ]; then
+  for i in "${MODELS[@]}"
+  do
+    train_language "$i"
+  done
+else
+  PIDS=()
+  for i in "${MODELS[@]}"
+  do
+    # Wait until fewer than CONCURRENCY languages are running
+    while [ "$(jobs -rp | wc -l)" -ge "${CONCURRENCY}" ]; do
+      sleep 5
+    done
+    ( train_language "$i" ) &
+    PIDS+=($!)
+  done
+  FAILED=()
+  for n in "${!PIDS[@]}"
+  do
+    if ! wait "${PIDS[$n]}"; then
+      FAILED+=("${MODELS[$n]}")
+    fi
+  done
+  if [ ${#FAILED[@]} -gt 0 ]; then
+    echo -e "\nTraining failed for: ${FAILED[*]}" >&2
+    exit 1
+  fi
+fi
 
 # Conducts finalization steps to collect all training (and evaluation) log files into a zip
 if [ ${CREATE_RELEASE} == "true" ]; then
