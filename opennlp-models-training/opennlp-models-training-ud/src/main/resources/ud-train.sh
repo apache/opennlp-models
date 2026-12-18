@@ -60,6 +60,18 @@ GPG_PUBLIC_KEY=""
 
 # Model(s) to train
 declare -a MODELS=("English|en|EWT" "Dutch|nl|Alpino" "French|fr|GSD" "German|de|GSD" "Italian|it|VIT" "Bulgarian|bg|BTB" "Czech|cs|PDTC" "Croatian|hr|SET" "Danish|da|DDT" "Estonian|et|EDT" "Finnish|fi|TDT" "Latvian|lv|LVTB" "Norwegian|no|Bokmaal" "Polish|pl|PDB" "Portuguese|pt|GSD" "Romanian|ro|RRT" "Russian|ru|GSD" "Serbian|sr|SET" "Slovenian|sl|SSJ" "Spanish|es|GSD" "Slovak|sk|SNK" "Swedish|sv|Talbanken" "Ukrainian|uk|IU" "Armenian|hy|BSUT" "Basque|eu|BDT" "Catalan|ca|AnCora" "Georgian|ka|GLC" "Greek|el|GDT" "Kazakh|kk|KTB" "Korean|ko|Kaist" "Icelandic|is|IcePaHC" "Turkish|tr|BOUN" "Afrikaans|af|AfriBooms" "Indonesian|id|GSD" "Irish|ga|IDT" "Persian|fa|PerDT")
+# The characters that can end a sentence, for languages whose sentences do not end with the default '.', '!' and '?'.
+# Without them, the sentence detector never splits: Hindi ends a sentence with '।' (danda), Urdu with '۔' and '؟'.
+# OpenNLP only knows the Japanese characters for the language code 'jpn', not for 'ja'.
+sentence_eos_chars() {
+  case "$1" in
+    hi) echo "।?!." ;;
+    ur) echo "۔؟!." ;;
+    ja) echo "。！？" ;;
+    *) echo "" ;;
+  esac
+}
+
 # Create output directory
 mkdir -p ${OUTPUT_MODELS}
 
@@ -92,7 +104,13 @@ do
   # Sentence model
   if [ ${TRAIN_SENTDETECT} == "true" ]; then
     echo -e "Training sentence model ${SUBSET} ${LANG}..."
-    ${OPENNLP_HOME}/bin/opennlp SentenceDetectorTrainer.conllu -params ${TRAIN_HOME}/${OPENNLP_CONFIG} -model ${OUTPUT_MODELS}/opennlp-${LANGCODE}-ud-${SUBSETLC}-sentence-${OPENNLP_MODEL_VERSION}-${OPENNLP_VERSION_NUMERIC}.bin -lang ${LANGCODE} -data ${UD_HOME}/UD_${LANG}-${SUBSET}/${LANGCODE}_${SUBSETLC}-ud-train.conllu -encoding ${ENCODING} -sentencesPerSample 10 > ${OUTPUT_MODELS}/opennlp-${LANGCODE}-ud-${SUBSETLC}-sentence-${OPENNLP_MODEL_VERSION}-${OPENNLP_VERSION_NUMERIC}.train
+    # The characters are stored in the model, so the evaluation uses them as well
+    EOS_CHARS=$(sentence_eos_chars ${LANGCODE})
+    EOS_ARGS=()
+    if [ -n "${EOS_CHARS}" ]; then
+      EOS_ARGS=(-eosChars "${EOS_CHARS}")
+    fi
+    ${OPENNLP_HOME}/bin/opennlp SentenceDetectorTrainer.conllu -params ${TRAIN_HOME}/${OPENNLP_CONFIG} -model ${OUTPUT_MODELS}/opennlp-${LANGCODE}-ud-${SUBSETLC}-sentence-${OPENNLP_MODEL_VERSION}-${OPENNLP_VERSION_NUMERIC}.bin -lang ${LANGCODE} "${EOS_ARGS[@]}" -data ${UD_HOME}/UD_${LANG}-${SUBSET}/${LANGCODE}_${SUBSETLC}-ud-train.conllu -encoding ${ENCODING} -sentencesPerSample 10 >${OUTPUT_MODELS}/opennlp-${LANGCODE}-ud-${SUBSETLC}-sentence-${OPENNLP_MODEL_VERSION}-${OPENNLP_VERSION_NUMERIC}.train
 
     if [ ${EVAL_AFTER_TRAINING} == "true" ]; then
       echo -e "Evaluating sentence model ${SUBSET} ${LANG}..."
