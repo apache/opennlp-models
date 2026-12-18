@@ -211,7 +211,16 @@ The script logs each training (and evaluation) step per selected language / tree
 #### Evaluating trained Models
 
 After a training step succeeds, a corresponding evaluation step is executed. If you want to skip it, set `EVAL_AFTER_TRAINING` to `false`.
-In case the evaluation is run, the resulting performance (accuracy) is written to files ending with `.eval`.                                                                                                                        
+In case the evaluation is run, the resulting performance (accuracy) is written to files ending with `.eval`.
+
+To compare two training runs, pass their ZIPs with eval and training logs, or two directories with `.eval` files, to `eval-diff.py`
+(Python 3). It prints a matrix per language and model type with the models that got better or worse, and those that are new or removed:
+
+```
+python3 eval-diff.py opennlp-training-eval-logs-1.3-2.5.4.zip opennlp-training-eval-logs-1.4-3.0.1.zip
+```
+
+With `--markdown`, the matrix is printed as a Markdown table; `--threshold` sets the smallest change that counts (default: 0.001).
 
 ### Adding new Models
 
