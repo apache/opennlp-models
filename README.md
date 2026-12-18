@@ -45,7 +45,7 @@ You can also follow our [mailing lists](https://opennlp.apache.org/mailing-lists
 
 ## Overview
 
-We provide **Tokenizer**, **Sentence Detector** and **Part-of-Speech Tagger** models for the following 40 languages:
+With release 1.4, we provide **Tokenizer**, **Sentence Detector**, **Part-of-Speech Tagger**, and **Lemmatizer** models for the following 40 languages:
 
    - Afrikaans
    - Arabic
