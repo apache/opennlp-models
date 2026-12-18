@@ -19,11 +19,11 @@ Welcome to Apache OpenNLP Models!
 ===========
 
 [![GitHub license](https://img.shields.io/badge/license-Apache%202-blue.svg)](https://raw.githubusercontent.com/apache/opennlp-models/main/LICENSE)
-<!-- [![Maven Central](https://img.shields.io/maven-central/v/org.apache.opennlp/opennlp-models)](https://img.shields.io/maven-central/v/org.apache.opennlp/opennlp-models) -->
 [![Build Status](https://github.com/apache/opennlp-models/workflows/Java%20CI/badge.svg)](https://github.com/apache/opennlp-models/actions)
 [![Contributors](https://img.shields.io/github/contributors/apache/opennlp-models)](https://github.com/apache/opennlp-models/graphs/contributors)
 [![GitHub pull requests](https://img.shields.io/github/issues-pr-raw/apache/opennlp-models.svg)](https://github.com/apache/opennlp-models/pulls)
 [![Stack Overflow](https://img.shields.io/badge/stack%20overflow-opennlp-f1eefe.svg)](https://stackoverflow.com/questions/tagged/opennlp)
+<!-- [![Maven Central](https://img.shields.io/maven-central/v/org.apache.opennlp/opennlp-models)](https://img.shields.io/maven-central/v/org.apache.opennlp/opennlp-models) -->
 
 The Apache OpenNLP library provides binary models for processing of natural language text. 
 This repository is intended for the distribution of model files as a Maven artifacts.
