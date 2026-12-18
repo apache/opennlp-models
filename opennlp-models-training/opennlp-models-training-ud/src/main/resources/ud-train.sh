@@ -39,7 +39,7 @@ OPENNLP_VERSION_NUMERIC="2.5.4"
 # The directory the resulting binary models are written to
 OUTPUT_MODELS="./ud-models-2.5.4"
 # The directory the ud treebanks are located in
-UD_HOME="./ud-treebanks-v2.16"
+UD_HOME="./ud-treebanks-v2.19"
 
 #################################################
 # Parameters for training, evaluation & release #
@@ -59,7 +59,7 @@ CREATE_RELEASE="false"
 GPG_PUBLIC_KEY=""
 
 # Model(s) to train
-declare -a MODELS=("English|en|EWT" "Dutch|nl|Alpino" "French|fr|GSD" "German|de|GSD" "Italian|it|VIT" "Bulgarian|bg|BTB" "Czech|cs|PDTC" "Croatian|hr|SET" "Danish|da|DDT" "Estonian|et|EDT" "Finnish|fi|TDT" "Latvian|lv|LVTB" "Norwegian|no|Bokmaal" "Polish|pl|PDB" "Portuguese|pt|GSD" "Romanian|ro|RRT" "Russian|ru|GSD" "Serbian|sr|SET" "Slovenian|sl|SSJ" "Spanish|es|GSD" "Slovak|sk|SNK" "Swedish|sv|Talbanken" "Ukrainian|uk|IU" "Armenian|hy|BSUT" "Basque|eu|BDT" "Catalan|ca|AnCora" "Georgian|ka|GLC" "Greek|el|GDT" "Kazakh|kk|KTB" "Korean|ko|Kaist" "Icelandic|is|IcePaHC" "Turkish|tr|BOUN" "Afrikaans|af|AfriBooms" "Indonesian|id|GSD" "Irish|ga|IDT" "Persian|fa|PerDT")
+declare -a MODELS=("English|en|EWT" "Dutch|nl|Alpino" "French|fr|GSD" "German|de|GSD" "Italian|it|VIT" "Bulgarian|bg|BTB" "Czech|cs|PDTC" "Croatian|hr|SET" "Danish|da|DDT" "Estonian|et|EDT" "Finnish|fi|TDT" "Latvian|lv|LVTB" "Norwegian|no|Bokmaal" "Polish|pl|PDB" "Portuguese|pt|GSD" "Romanian|ro|RRT" "Russian|ru|GSD" "Serbian|sr|SET" "Slovenian|sl|SSJ" "Spanish|es|GSD" "Slovak|sk|SNK" "Swedish|sv|Talbanken" "Ukrainian|uk|IU" "Armenian|hy|BSUT" "Basque|eu|BDT" "Catalan|ca|AnCora" "Georgian|ka|GLC" "Greek|el|GDT" "Kazakh|kk|KTB" "Korean|ko|Kaist" "Icelandic|is|IcePaHC" "Turkish|tr|BOUN" "Afrikaans|af|AfriBooms" "Indonesian|id|GSD" "Irish|ga|IDT" "Persian|fa|PerDT" "Hindi|hi|HDTB" "Urdu|ur|UDTB" "Thai|th|TUD")
 # The characters that can end a sentence, for languages whose sentences do not end with the default '.', '!' and '?'.
 # Without them, the sentence detector never splits: Hindi ends a sentence with '।' (danda), Urdu with '۔' and '؟'.
 # OpenNLP only knows the Japanese characters for the language code 'jpn', not for 'ja'.

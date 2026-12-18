@@ -182,7 +182,7 @@ Simply switch off a certain type, by setting the corresponding variable to false
 
 #### Selecting languages
 
-By default, treebanks of 36 supported languages are included in the `MODELS` variable of the script.
+By default, treebanks of 39 languages are included in the `MODELS` variable of the script.
 If only a smaller or different (sub-)set is required, this variable can simply be edited.
 The format must be followed: `<Language>|<2-digit-locale-code>|<UD treebank name>`, for example: `English|en|EWT` or `Swedish|sv|Talbanken`.
 
