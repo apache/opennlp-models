@@ -30,14 +30,14 @@ TRAIN_HOME="./"
 ENCODING="UTF-8"
 # The file to configure the number of compute threads and training iterations
 OPENNLP_CONFIG="ud-train.conf"
-# The directory a stable OpenNLP release is located in
-OPENNLP_HOME="./apache-opennlp-2.5.4"
+# The directory a stable OpenNLP release is located in (OpenNLP 3.x needs Java 21; its models do not load in OpenNLP 2.x)
+OPENNLP_HOME="./apache-opennlp-3.0.1"
 # The target version for training opennlp-models
-OPENNLP_MODEL_VERSION="1.3"
+OPENNLP_MODEL_VERSION="1.4"
 # The version of OpenNLP tools to use for training
-OPENNLP_VERSION_NUMERIC="2.5.4"
+OPENNLP_VERSION_NUMERIC="3.0.1"
 # The directory the resulting binary models are written to
-OUTPUT_MODELS="./ud-models-2.5.4"
+OUTPUT_MODELS="./ud-models-3.0.1"
 # The directory the ud treebanks are located in
 UD_HOME="./ud-treebanks-v2.19"
 
