@@ -32,6 +32,10 @@ ENCODING="UTF-8"
 OPENNLP_CONFIG="ud-train.conf"
 # The directory a stable OpenNLP release is located in (OpenNLP 3.x needs Java 21; its models do not load in OpenNLP 2.x)
 OPENNLP_HOME="./apache-opennlp-3.0.1"
+# The maximum heap of each OpenNLP call (-Xmx), e.g. 16G, or empty for the JVM default, a quarter of the physical memory,
+# which is too little for some models, e.g. the English EWT lemmatizer. Set it here or in the environment. bin/opennlp
+# reads JAVA_HEAP and ignores JAVA_OPTS (https://github.com/apache/opennlp/issues/1772).
+export JAVA_HEAP="${JAVA_HEAP-16G}"
 # The target version for training opennlp-models
 OPENNLP_MODEL_VERSION="1.4"
 # The version of OpenNLP tools to use for training
