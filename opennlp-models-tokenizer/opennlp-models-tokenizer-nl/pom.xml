@@ -33,10 +33,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-nl-ud-alpino-tokens-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>edd47239bba44677cf92ca397a99233fbad5e4089c66e7627b91592b3c253b01</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-nl-ud-alpino-tokens-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>a6e3a19d6290b0230898c1a84126f983e9ce4bcd1f131301ab21233cd7956f3c</model.sha256>
         <model.language>nl</model.language>
     </properties>
 

@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-pos-es</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-es-ud-gsd-pos-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>c1d7e327acae631bd25936f2efc51c0110c9338fd6e52cfa3e3b234963e55cd5</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-es-ud-gsd-pos-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>b01ebe787c8a0052203cbdd87c237e9d877ada6ff788c4263c5908d71349d305</model.sha256>
     <model.language>es</model.language> 
   </properties>  
   <build> 

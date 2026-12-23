@@ -32,10 +32,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-sv-ud-talbanken-lemmas-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>7226cff590346ca92ef1369ac90354fdd54668e26dab2b30beb2caf71ed8b551</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-sv-ud-talbanken-lemmas-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>0eafbf0edb1d1a259ce08fa7ed4d52130eed339761cda5c2f37a89453ee1f0c8</model.sha256>
         <model.language>sv</model.language>
     </properties>
 

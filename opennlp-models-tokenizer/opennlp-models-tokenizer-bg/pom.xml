@@ -33,10 +33,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-bg-ud-btb-tokens-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>dc99668c1242f5301b946fc0208a2e30ac0b868a618214fa1469b25deefa61a7</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-bg-ud-btb-tokens-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>6bc65507b1982c94e0fece66837ea6eb4d87c3d03e7313fba5bf83d5a604a409</model.sha256>
         <model.language>bg</model.language>
     </properties>
 

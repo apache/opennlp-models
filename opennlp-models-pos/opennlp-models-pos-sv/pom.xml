@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-pos-sv</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-sv-ud-talbanken-pos-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>3688b97744cf5b0c0bdde94936c7f8e5c0f04eb0ee74ad3430098f7046f30591</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-sv-ud-talbanken-pos-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>327db64bde20bf21465fec786ad25800c07b2db0f5b2fe8ce76ee907d48c21b9</model.sha256>
     <model.language>sv</model.language> 
   </properties>  
   <build> 

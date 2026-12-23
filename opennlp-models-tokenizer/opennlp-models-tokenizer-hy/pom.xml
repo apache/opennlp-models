@@ -33,10 +33,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-hy-ud-bsut-tokens-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>51db34305535e4e4e6e80e14913cc88129541a3e72019bc62b3ce8368fe4cbcf</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-hy-ud-bsut-tokens-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>cd4507d3a2705ce5e0a05ba799a08a39fc32116eeec91752faaee50ce4158ac7</model.sha256>
         <model.language>hy</model.language>
     </properties>
 

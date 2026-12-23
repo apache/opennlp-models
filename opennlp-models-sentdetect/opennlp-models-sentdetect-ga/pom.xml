@@ -33,10 +33,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-ga-ud-idt-sentence-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>96439de2d1aa9e24a716f0b1b2ce4a7f237e9ea01446bf7c136e0ae2d64e1c14</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-ga-ud-idt-sentence-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>78ed514ef1efb18c920c5a634ae5db965446c387bb87a61e6db555ef8b00107c</model.sha256>
         <model.language>ga</model.language>
     </properties>
 

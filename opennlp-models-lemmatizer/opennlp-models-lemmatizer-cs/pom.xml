@@ -32,10 +32,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-cs-ud-pdtc-lemmas-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>df5874a228a69e7e051bbda72e4ff466e5a2cdbfcb5243c692bd43f16770d560</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-cs-ud-pdtc-lemmas-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>f51e744965069b089d21ff8b1d9d67920ab20c6cba858396a6bee2a273bcfeae</model.sha256>
         <model.language>cs</model.language>
     </properties>
 

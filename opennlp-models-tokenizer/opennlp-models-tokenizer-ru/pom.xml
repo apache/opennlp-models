@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-tokenizer-ru</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-ru-ud-gsd-tokens-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>4d8822e98e3376ad2fed12539d72908c8c13fda027cdb78ada0daec1fd26d82c</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-ru-ud-gsd-tokens-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>8a5b8d72e1f1ecac3cf396f11b818680c55cdaa1cef7bb6d2cb6c20c16d47e24</model.sha256>
     <model.language>ru</model.language> 
   </properties>  
   <build> 

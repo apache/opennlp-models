@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-tokenizer-sk</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-sk-ud-snk-tokens-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>d68efa277b130e67960a1c4876cd0baabeb71ae95b2374e17da7a877020dbb98</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-sk-ud-snk-tokens-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>1ebba80898dd58f3e006e5fa793f9023529b632c27f207252b70fa79b7011632</model.sha256>
     <model.language>sk</model.language> 
   </properties>  
   <build> 

@@ -88,8 +88,8 @@ With release 1.4, we provide **Tokenizer**, **Sentence Detector**, **Part-of-Spe
    - Ukrainian
    - Urdu
 
-These models are compatible with OpenNLP `>= 1.0.0`. Further details are available at the [OpenNLP Models](https://opennlp.apache.org/models.html) 
-page and in the [CHANGELOG](https://dist.apache.org/repos/dist/release/opennlp/models/ud-models-1.3/CHANGES).
+These models are compatible with OpenNLP `>= 3.0.0`. Further details are available at the [OpenNLP Models](https://opennlp.apache.org/models.html) 
+page and in the [CHANGELOG](https://dist.apache.org/repos/dist/release/opennlp/models/ud-models-1.4/CHANGES).
 
 In addition, we provide a **Language Detector**, which is able to detect 103 languages in ISO 693-3 standard. 
 Works well with longer texts that have at least 2 sentences or more from the same language. 
@@ -115,7 +115,7 @@ You can import UD-based model artifacts directly via Maven, SBT or Gradle, for i
 </dependency>
 ```
 
-for all **36** supported languages, listed on the Apache OpenNLP [Model page](https://opennlp.apache.org/models.html).
+for all **40** supported languages, listed on the Apache OpenNLP [Model page](https://opennlp.apache.org/models.html).
 
 The broader langdetect model can be referenced like this:   
 

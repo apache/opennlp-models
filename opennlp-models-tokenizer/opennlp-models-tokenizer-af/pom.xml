@@ -33,10 +33,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-af-ud-afribooms-tokens-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>4963cc7eeabb3230cdb55d3a9805b0f624bb549e8bb2478017adaf62c7175e5b</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-af-ud-afribooms-tokens-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>b422e93b5769586b3baa06871252e4b9f30d80328f7dbe1a06ab1e6ff0cba688</model.sha256>
         <model.language>af</model.language>
     </properties>
 

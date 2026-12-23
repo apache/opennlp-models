@@ -33,10 +33,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-is-ud-icepahc-tokens-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>d1c915c015e4e4dabba649b06d505af4b9e985e566219af34745855d376d83dc</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-is-ud-icepahc-tokens-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>a0bb1ef8819e49f9df32bed4bc2f96b345521a9892f7cec35bbee2dd5e778306</model.sha256>
         <model.language>is</model.language>
     </properties>
 

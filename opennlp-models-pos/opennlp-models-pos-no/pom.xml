@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-pos-no</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-no-ud-bokmaal-pos-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>a3b9d19ec319dcbb5deac131ed98fa1a11278d3c377dbc0b6ed956fbee53840c</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-no-ud-bokmaal-pos-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>9acf7967fd513940ee6d6d577e7685c0cea2330cbf70e769c21b2b30378473df</model.sha256>
     <model.language>no</model.language> 
   </properties>  
   <build> 

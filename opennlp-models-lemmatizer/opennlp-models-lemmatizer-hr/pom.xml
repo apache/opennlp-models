@@ -32,10 +32,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-hr-ud-set-lemmas-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>7e7ad7547b6ed43fdef0f9b256403a9231400074383c4ef1550daadef58e39bc</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-hr-ud-set-lemmas-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>e81a05bdd17f42177c206eea62510888525511d3e01c3c21d0f805572d02c5f9</model.sha256>
         <model.language>hr</model.language>
     </properties>
 

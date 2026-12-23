@@ -33,6 +33,7 @@ under the License.
 
     <modules>
         <module>opennlp-models-tokenizer-af</module>
+        <module>opennlp-models-tokenizer-ar</module>
         <module>opennlp-models-tokenizer-bg</module>
         <module>opennlp-models-tokenizer-ca</module>
         <module>opennlp-models-tokenizer-cs</module>
@@ -47,11 +48,13 @@ under the License.
         <module>opennlp-models-tokenizer-fi</module>
         <module>opennlp-models-tokenizer-fr</module>
         <module>opennlp-models-tokenizer-ga</module>
+        <module>opennlp-models-tokenizer-hi</module>
         <module>opennlp-models-tokenizer-hr</module>
         <module>opennlp-models-tokenizer-hy</module>
         <module>opennlp-models-tokenizer-id</module>
         <module>opennlp-models-tokenizer-is</module>
         <module>opennlp-models-tokenizer-it</module>
+        <module>opennlp-models-tokenizer-ja</module>
         <module>opennlp-models-tokenizer-ka</module>
         <module>opennlp-models-tokenizer-kk</module>
         <module>opennlp-models-tokenizer-ko</module>
@@ -68,7 +71,7 @@ under the License.
         <module>opennlp-models-tokenizer-sv</module>
         <module>opennlp-models-tokenizer-tr</module>
         <module>opennlp-models-tokenizer-uk</module>
+        <module>opennlp-models-tokenizer-ur</module>
     </modules>
-
 
 </project>

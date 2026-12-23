@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-sentdetect-no</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-no-ud-bokmaal-sentence-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>3e85d4564085be8374698e801869c0902d3415b7298430befe2ddf57a2b31d94</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-no-ud-bokmaal-sentence-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>3315d9cf6116a6729d5694b2250768e5574c343f6e6e570cb18bc92ee2482bda</model.sha256>
     <model.language>no</model.language> 
   </properties>  
   <build> 

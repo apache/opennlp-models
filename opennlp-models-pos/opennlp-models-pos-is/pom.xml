@@ -32,10 +32,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-is-ud-icepahc-pos-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>324c830c9f4b25899bde21f2c5146e690cb9a937c1ae20394147321d40cd2ecb</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-is-ud-icepahc-pos-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>c8e01f55f0d80a090b5eb1a012d3b2dccf75c1a5678dd6c790b4e5651d40a9bf</model.sha256>
         <model.language>is</model.language>
     </properties>
 

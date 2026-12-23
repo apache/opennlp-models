@@ -32,10 +32,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-hr-ud-set-pos-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>2ff7a15bcedb964fcf3d79142e93dad2ac6b0dcc3c142b77119ba3937653feb0</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-hr-ud-set-pos-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>af1e0a8ee23957e8a605a30c5046dcabdfd2ad69ba97a42ff365f68b7164eda4</model.sha256>
         <model.language>hr</model.language>
     </properties>
 

@@ -32,10 +32,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-ca-ud-ancora-pos-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>26f6b29a07b7d55ec3d007cb4e3935172526397b2c284e2b85ea431d1703a348</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-ca-ud-ancora-pos-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>6dd08ff76cf5f73d503bb2d6f0001153d89c105d7a61f6dcb8bcc6cc7d691470</model.sha256>
         <model.language>ca</model.language>
     </properties>
 

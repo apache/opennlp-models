@@ -32,10 +32,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-eu-ud-bdt-pos-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>6a3b534b1e0a5aa42d8caa18235284b3cbeabbcb1f43c4278b1d36393cbd28db</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-eu-ud-bdt-pos-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>7c113feb8203648edef937b42bbcdace4d20b2ca3372c0ad0d8b9cb2091ced18</model.sha256>
         <model.language>eu</model.language>
     </properties>
 

@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-pos-sk</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-sk-ud-snk-pos-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>c4c0d0971e430c28abaec5ca01f67e62f711a9f57064457aee57163a1b2764fb</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-sk-ud-snk-pos-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>058212c559743698994c67c335a0d4ba8213cab599d7bf4754a91c454311bfbd</model.sha256>
     <model.language>sk</model.language> 
   </properties>  
   <build> 

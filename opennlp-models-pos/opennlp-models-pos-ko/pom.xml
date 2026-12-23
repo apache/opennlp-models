@@ -32,10 +32,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-ko-ud-kaist-pos-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>53d0b1b274728c89357e4910514c5d089a81aa1218abedd5b36809e58e20d70d</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-ko-ud-kaist-pos-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>f93c86af639475a7a87ecdb7ceb27f4b4136f28f4eaf04d38f81829f7cef0761</model.sha256>
         <model.language>ko</model.language>
     </properties>
 

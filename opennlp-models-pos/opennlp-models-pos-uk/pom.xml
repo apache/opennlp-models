@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-pos-uk</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-uk-ud-iu-pos-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>ad910ecf9e412413f76add35edc68a48b99d93d8dda2db9d7de8be5d15c678ee</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-uk-ud-iu-pos-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>fd51876109539548f25acdacfc61723df4ea1c38232c84d274f91cd2b144c1c4</model.sha256>
     <model.language>uk</model.language> 
   </properties>  
   <build> 

@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-pos-fi</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-fi-ud-tdt-pos-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>a2dc898b7f42a8b5d059194e147082d7dc945126f898f3d224be9bf9a987c413</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-fi-ud-tdt-pos-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>62abe0c133828da924276c218535f6bf449162b95af0c88b3b46003d666988b9</model.sha256>
     <model.language>fi</model.language> 
   </properties>  
   <build> 

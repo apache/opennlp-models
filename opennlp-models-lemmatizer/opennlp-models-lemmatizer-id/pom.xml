@@ -33,10 +33,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-id-ud-gsd-lemmas-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>2a34f6b9d6028f25e8f1f40322c1c694012975e4239956a02da3262e23c285be</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-id-ud-gsd-lemmas-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>0adff3d7718a74f2be7208d14881ec0b5614cd5838430674f13663f9f51a34c3</model.sha256>
         <model.language>id</model.language>
     </properties>
 

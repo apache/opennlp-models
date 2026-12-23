@@ -33,6 +33,7 @@ under the License.
 
     <modules>
         <module>opennlp-models-sentdetect-af</module>
+        <module>opennlp-models-sentdetect-ar</module>
         <module>opennlp-models-sentdetect-bg</module>
         <module>opennlp-models-sentdetect-ca</module>
         <module>opennlp-models-sentdetect-cs</module>
@@ -47,11 +48,13 @@ under the License.
         <module>opennlp-models-sentdetect-fi</module>
         <module>opennlp-models-sentdetect-fr</module>
         <module>opennlp-models-sentdetect-ga</module>
+        <module>opennlp-models-sentdetect-hi</module>
         <module>opennlp-models-sentdetect-hr</module>
         <module>opennlp-models-sentdetect-hy</module>
         <module>opennlp-models-sentdetect-id</module>
         <module>opennlp-models-sentdetect-is</module>
         <module>opennlp-models-sentdetect-it</module>
+        <module>opennlp-models-sentdetect-ja</module>
         <module>opennlp-models-sentdetect-ka</module>
         <module>opennlp-models-sentdetect-kk</module>
         <module>opennlp-models-sentdetect-ko</module>
@@ -68,6 +71,7 @@ under the License.
         <module>opennlp-models-sentdetect-sv</module>
         <module>opennlp-models-sentdetect-tr</module>
         <module>opennlp-models-sentdetect-uk</module>
+        <module>opennlp-models-sentdetect-ur</module>
     </modules>
 
 </project>

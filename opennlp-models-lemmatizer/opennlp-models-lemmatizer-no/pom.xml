@@ -32,10 +32,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-no-ud-bokmaal-lemmas-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>28045a5d7b304d93e5359998004caa72c7e9b8858dd9328986ced777a6e71007</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-no-ud-bokmaal-lemmas-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>b91c3b7fdba099954b91f56f2f025602a479e258111af7703bc20b406daf04fa</model.sha256>
         <model.language>no</model.language>
     </properties>
 

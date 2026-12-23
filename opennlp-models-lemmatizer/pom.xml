@@ -33,6 +33,7 @@
 
   <modules>
     <module>opennlp-models-lemmatizer-af</module>
+    <module>opennlp-models-lemmatizer-ar</module>
     <module>opennlp-models-lemmatizer-bg</module>
     <module>opennlp-models-lemmatizer-ca</module>
     <module>opennlp-models-lemmatizer-cs</module>
@@ -47,11 +48,13 @@
     <module>opennlp-models-lemmatizer-fi</module>
     <module>opennlp-models-lemmatizer-fr</module>
     <module>opennlp-models-lemmatizer-ga</module>
+    <module>opennlp-models-lemmatizer-hi</module>
     <module>opennlp-models-lemmatizer-hr</module>
     <module>opennlp-models-lemmatizer-hy</module>
     <module>opennlp-models-lemmatizer-id</module>
     <module>opennlp-models-lemmatizer-is</module>
     <module>opennlp-models-lemmatizer-it</module>
+    <module>opennlp-models-lemmatizer-ja</module>
     <module>opennlp-models-lemmatizer-ka</module>
     <module>opennlp-models-lemmatizer-kk</module>
     <module>opennlp-models-lemmatizer-ko</module>
@@ -68,6 +71,7 @@
     <module>opennlp-models-lemmatizer-sv</module>
     <module>opennlp-models-lemmatizer-tr</module>
     <module>opennlp-models-lemmatizer-uk</module>
+    <module>opennlp-models-lemmatizer-ur</module>
   </modules>
 
 </project>

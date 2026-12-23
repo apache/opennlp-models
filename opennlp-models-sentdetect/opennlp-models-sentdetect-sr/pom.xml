@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-sentdetect-sr</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-sr-ud-set-sentence-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>20d32ecf97d47c8bc1137381539f0265465379f06d0420c3648aceb083f842fd</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-sr-ud-set-sentence-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>159e69e57df3b22c7894f4b56d597a96afd96170b4ac690b2b450b72e61eccff</model.sha256>
     <model.language>sr</model.language> 
   </properties>  
   <build> 

@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-tokenizer-ro</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-ro-ud-rrt-tokens-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>f0cfb05b28a03946e108313a59df774d011cc289f8c93256f89174565784f565</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-ro-ud-rrt-tokens-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>ee7d8093ff52acf2e6ddbb4dea28a3a479fd468cba90d3dfcbebb646ecb113e0</model.sha256>
     <model.language>ro</model.language> 
   </properties>  
   <build> 

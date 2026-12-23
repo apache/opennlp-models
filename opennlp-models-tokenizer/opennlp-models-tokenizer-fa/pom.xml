@@ -33,10 +33,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-fa-ud-perdt-tokens-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>5f7e91d8e6419dd5971ac194dfa81280e03f89fa94224dabb0531858a5bcf464</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-fa-ud-perdt-tokens-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>84b386755d9aa2f45f413f97c0f26a1b459350dcf181e65b70c09ab2d7f3606a</model.sha256>
         <model.language>fa</model.language>
     </properties>
 

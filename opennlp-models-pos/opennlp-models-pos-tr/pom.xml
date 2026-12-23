@@ -31,10 +31,10 @@ under the License.
 
     <properties>
         <dist.base>${asf.dist.base}</dist.base>
-        <model.family>ud-models-1.3</model.family>
-        <model.name>opennlp-tr-ud-boun-pos-1.3-2.5.4.bin</model.name>
-        <model.version>2.5.4</model.version>
-        <model.sha256>f0dcb6269f48871c55e924f4b9fc784136c2d9f5f340579b2fce58b1c074fffb</model.sha256>
+        <model.family>ud-models-1.4</model.family>
+        <model.name>opennlp-tr-ud-boun-pos-1.4-3.0.1.bin</model.name>
+        <model.version>3.0.1</model.version>
+        <model.sha256>a597edcbc990c819db51b2c8224a4e07bef31cf9cb8281af1b6cd2237c06c7d4</model.sha256>
         <model.language>tr</model.language>
     </properties>
 

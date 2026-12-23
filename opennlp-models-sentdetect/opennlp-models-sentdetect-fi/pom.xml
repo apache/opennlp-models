@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-sentdetect-fi</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-fi-ud-tdt-sentence-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>bd2e644264d46d1616fe1e08839381dd15ba78102db851db24bd8d67248a38cd</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-fi-ud-tdt-sentence-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>5d03fb891a1258c686dfe987416f52235675243964c3c843313c7b36f4c7ebbf</model.sha256>
     <model.language>fi</model.language> 
   </properties>  
   <build> 

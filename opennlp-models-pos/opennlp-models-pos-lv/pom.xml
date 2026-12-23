@@ -29,10 +29,10 @@ under the License.
   <artifactId>opennlp-models-pos-lv</artifactId>  
   <properties> 
     <dist.base>${asf.dist.base}</dist.base>  
-    <model.family>ud-models-1.3</model.family>
-    <model.name>opennlp-lv-ud-lvtb-pos-1.3-2.5.4.bin</model.name>
-    <model.version>2.5.4</model.version>
-    <model.sha256>41fa82b7ecd045cf8b59608507fc6b2912d034e941b1d6b5e11ecf15a8ffa314</model.sha256>
+    <model.family>ud-models-1.4</model.family>
+    <model.name>opennlp-lv-ud-lvtb-pos-1.4-3.0.1.bin</model.name>
+    <model.version>3.0.1</model.version>
+    <model.sha256>2ef1fefcaf9f56c5125db44e9ff2e008f7e235c7d7989a93d02dd36a8cbc051b</model.sha256>
     <model.language>lv</model.language> 
   </properties>  
   <build> 

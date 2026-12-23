@@ -33,6 +33,7 @@ under the License.
 
     <modules>
         <module>opennlp-models-pos-af</module>
+        <module>opennlp-models-pos-ar</module>
         <module>opennlp-models-pos-bg</module>
         <module>opennlp-models-pos-ca</module>
         <module>opennlp-models-pos-cs</module>
@@ -47,11 +48,13 @@ under the License.
         <module>opennlp-models-pos-fi</module>
         <module>opennlp-models-pos-fr</module>
         <module>opennlp-models-pos-ga</module>
+        <module>opennlp-models-pos-hi</module>
         <module>opennlp-models-pos-hr</module>
         <module>opennlp-models-pos-hy</module>
         <module>opennlp-models-pos-id</module>
         <module>opennlp-models-pos-is</module>
         <module>opennlp-models-pos-it</module>
+        <module>opennlp-models-pos-ja</module>
         <module>opennlp-models-pos-ka</module>
         <module>opennlp-models-pos-kk</module>
         <module>opennlp-models-pos-ko</module>
@@ -68,6 +71,7 @@ under the License.
         <module>opennlp-models-pos-sv</module>
         <module>opennlp-models-pos-tr</module>
         <module>opennlp-models-pos-uk</module>
+        <module>opennlp-models-pos-ur</module>
     </modules>
 
 </project>
