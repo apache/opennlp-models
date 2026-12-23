@@ -31,7 +31,7 @@
 
 	<groupId>org.apache.opennlp</groupId>
 	<artifactId>opennlp-models</artifactId>
-	<version>1.4.0</version>
+	<version>1.4.1-SNAPSHOT</version>
 	<packaging>pom</packaging>
 
 	<name>Apache OpenNLP Models</name>
@@ -105,7 +105,7 @@
 		<sf.dist.base>https://opennlp.sourceforge.net/models-1.5/</sf.dist.base>
 
 		<!-- Reproducible builds; maven-release-plugin sets it to the release time -->
-		<project.build.outputTimestamp>2026-12-23T17:26:14Z</project.build.outputTimestamp>
+		<project.build.outputTimestamp>2026-12-23T17:29:49Z</project.build.outputTimestamp>
 
 		<!-- maven plugin versions -->
 		<download.plugin.version>1.13.0</download.plugin.version>
