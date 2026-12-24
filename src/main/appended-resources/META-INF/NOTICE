@@ -1,0 +1,6 @@
+
+The models were trained on treebanks of the Universal Dependencies project
+(https://universaldependencies.org/), version 2.19. Each treebank is
+distributed under its own license, stated in its README. Training models on
+this data and releasing them under the Apache License 2.0 was approved by the
+ASF in LEGAL-309 (https://issues.apache.org/jira/browse/LEGAL-309).
