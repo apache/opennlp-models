@@ -31,6 +31,19 @@
   <name>Apache OpenNLP Models :: Lemmatizer</name>
   <packaging>pom</packaging>
 
+  <build>
+    <plugins>
+      <plugin>
+        <!-- Appends the citation of the UD training data to the NOTICE of each model jar -->
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-remote-resources-plugin</artifactId>
+        <configuration>
+          <appendedResourcesDirectory>${project.basedir}/../../src/main/appended-resources</appendedResourcesDirectory>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+
   <modules>
     <module>opennlp-models-lemmatizer-af</module>
     <module>opennlp-models-lemmatizer-ar</module>
