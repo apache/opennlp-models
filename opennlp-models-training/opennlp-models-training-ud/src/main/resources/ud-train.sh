@@ -70,13 +70,15 @@ GPG_PUBLIC_KEY=""
 declare -a MODELS=("English|en|EWT" "Dutch|nl|Alpino" "French|fr|GSD" "German|de|GSD" "Italian|it|VIT" "Bulgarian|bg|BTB" "Czech|cs|PDTC" "Croatian|hr|SET" "Danish|da|DDT" "Estonian|et|EDT" "Finnish|fi|TDT" "Latvian|lv|LVTB" "Norwegian|no|Bokmaal" "Polish|pl|PDB" "Portuguese|pt|GSD" "Romanian|ro|RRT" "Russian|ru|GSD" "Serbian|sr|SET" "Slovenian|sl|SSJ" "Spanish|es|GSD" "Slovak|sk|SNK" "Swedish|sv|Talbanken" "Ukrainian|uk|IU" "Armenian|hy|BSUT" "Basque|eu|BDT" "Catalan|ca|AnCora" "Georgian|ka|GLC" "Greek|el|GDT" "Kazakh|kk|KTB" "Korean|ko|Kaist" "Icelandic|is|IcePaHC" "Turkish|tr|BOUN" "Afrikaans|af|AfriBooms" "Indonesian|id|GSD" "Irish|ga|IDT" "Persian|fa|PerDT" "Arabic|ar|PADT" "Hindi|hi|HDTB" "Urdu|ur|UDTB" "Japanese|ja|GSD")
 # The characters that can end a sentence, for languages whose sentences do not end with the default '.', '!' and '?'.
 # Without them, the sentence detector never splits: Hindi ends a sentence with '।' (danda), Urdu with '۔' and '؟'.
-# OpenNLP only knows the Japanese characters for the language code 'jpn', not for 'ja'. In Japanese, '。' nearly always
-# ends a sentence, so with '。！？' alone the training data has no counterexamples and the training fails ("Not enough
-# training data"). The closing quote '」' mostly does not end a sentence and gives them; the treebank also uses '!' and '?'.
+# Arabic ends a question with '؟'. OpenNLP 3.1.0 knows the Arabic and Japanese characters itself, the OpenNLP version
+# used here does not, so they are given explicitly. In Japanese, '。' nearly always ends a sentence, so with '。！？'
+# alone the training data has no counterexamples and the training fails ("Not enough training data"). The closing
+# quote '」' mostly does not end a sentence and gives them; the treebank also uses '!' and '?'.
 sentence_eos_chars() {
   case "$1" in
     hi) echo "।?!." ;;
     ur) echo "۔؟!." ;;
+    ar) echo "؟.!?" ;;
     ja) echo "。！？!?」" ;;
     *) echo "" ;;
   esac
